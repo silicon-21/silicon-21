@@ -1,11 +1,11 @@
 Shishir Iyer's Github
 ====================
 
-I'm Shishir, and I'm a CS master's alumnus from UCSD and backend engineer with experience at Intuit.
+I'm Shishir, and I'm a software engineer at Qualcomm and a CS master's alumnus from UCSD.
 
 Links:
 ---------
- - [Resume](shishir_iyer_resume_v33.pdf)
- - [Linkedin](https://www.linkedin.com/in/shishir-iyer-1973ba1a5/)
+ - [Resume](shishir_iyer_resume_v36.pdf)
+ - [Linkedin](https://www.linkedin.com/in/shishir-iyer/)
  - [Website](https://silicon-21.github.io)
  - [Instagram](https://www.instagram.com/shishiriyer_photography/)
